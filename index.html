@@ -361,7 +361,7 @@ body.noir { background: linear-gradient(100deg, var(--void) 0%, var(--plum) 55%,
     var bx = document.createElement("div"); bx.className = "box"; p.appendChild(bx); pols.appendChild(p);
     makeSlot(bx, "pol-" + i, "Photo " + (i + 1), JOURNEY[i][0], JOURNEY[i][1], JOURNEY[i][2]);
   }
-  makeSlot(document.getElementById("frame-slot"), "frame-photo", "Framed photo", "photos/moment.jpg", "50% 45%", "Glory smiling on a beach at dusk with her arms open");
+  makeSlot(document.getElementById("frame-slot"), "frame-photo", "Framed photo", "moment.jpg", "50% 45%", "Glory smiling on a beach at dusk with her arms open");
   picker.addEventListener("change", function () {
     var f = picker.files && picker.files[0]; if (!f || !target) return;
     var rd = new FileReader(), t = target;
